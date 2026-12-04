@@ -12,8 +12,8 @@
 1. Download a [C++ compiler](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022).
 2. Clone the repo
    ```sh
-   git clone https://github.com/DarioArzaba/CPPStandAlonePrograms.git
-   cd CPPStandAlonePrograms
+   git clone https://github.com/DarioArzaba/Cpp-Console-Programs-Archive.git
+   cd Cpp-Console-Programs-Archive
    cd 'Practice Files'
    ```
 3. Once installed you can run any file opening the *Developer Command Prompt* and using the `cl` command, for example
